@@ -1,240 +1,279 @@
-# OpenClaw - Autonomous Strategic Brand Engine
+# 🦾 OpenClaw  
+## Autonomous Strategic Brand Engine on Base
 
-A self-sustaining, intelligent media hedge fund that autonomously identifies emerging cultural trends, creates and deploys onchain media assets (tokens and NFTs) on the Base network, strategically manages its own treasury, and adapts market activities based on performance and sentiment.
+> A self-sustaining AI-powered media hedge fund that detects emerging cultural trends, deploys onchain assets, manages capital autonomously, and adapts in real-time.
 
-![OpenClaw Banner](https://img.shields.io/badge/OpenClaw-Autonomous%20Brand%20Engine-blue)
+![OpenClaw](https://img.shields.io/badge/OpenClaw-Autonomous%20Brand%20Engine-blue)
 ![Base Network](https://img.shields.io/badge/Base-Network-0052FF)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
-## Features
+---
 
-### Core Capabilities
+## 🚀 Overview
 
-- **Trend Detection & Sentiment Analysis**
-  - Monitors X (Twitter) and Farcaster for emerging narratives
-  - Uses NLP for granular sentiment scoring
-  - Tracks virality metrics and engagement patterns
+**OpenClaw** is an autonomous strategic brand engine operating on the **Base network**.
 
-- **Creative Asset Generation**
-  - Autonomously generates visual assets (images, GIFs, videos)
-  - Creates platform-optimized social media content
-  - Maintains consistent brand identity
+It continuously:
 
-- **Onchain Asset Deployment**
-  - Deploys tokens via Clanker on Base network
-  - Deploys NFT collections via Zora
-  - Provides initial liquidity on Base DEXs
+1. Detects emerging cultural narratives  
+2. Generates creative media assets  
+3. Deploys tokens and NFTs onchain  
+4. Allocates treasury capital intelligently  
+5. Learns from market feedback  
 
-- **Financial Intelligence Layer**
-  - Real-time ROI tracking and portfolio management
-  - Dynamic treasury allocation based on performance
-  - Automated risk management (stop-loss, take-profit)
-  - Public financial logging for transparency
+The result is a transparent, adaptive, onchain-native media fund.
 
-- **Social Integration**
-  - Automated posting to X and Farcaster
-  - Engagement tracking and feedback loops
-  - Community interaction and growth
+---
 
-### Admin Dashboard
+## 🧠 Core Capabilities
 
-- Real-time agent status monitoring
-- Financial dashboard with ROI metrics
-- Social media performance analytics
-- Deployment history and logs
-- Configuration management interface
-- Manual intervention controls
+### 🔎 Trend Detection & Sentiment Intelligence
+- Monitors **X (Twitter)** and **Farcaster**
+- NLP-powered sentiment scoring
+- Virality and engagement tracking
+- Narrative emergence detection
 
-## Architecture
+---
 
-```
+### 🎨 Autonomous Creative Engine
+- Generates:
+  - Images
+  - GIFs
+  - Short-form video concepts
+  - Platform-optimized social content
+- Maintains consistent brand identity
+- Optimized for engagement loops
+
+---
+
+### ⛓️ Onchain Asset Deployment (Base Native)
+- Token deployment via **Clanker**
+- NFT deployment via **Zora**
+- Automated liquidity provisioning
+- Transparent onchain tracking
+
+---
+
+### 💰 Financial Intelligence Layer
+- Real-time ROI and PnL tracking
+- Dynamic treasury allocation
+- Risk controls:
+  - Stop-loss automation
+  - Take-profit triggers
+  - Allocation caps
+- Public financial logging
+
+---
+
+### 🌐 Social Feedback Integration
+- Autonomous posting to:
+  - X
+  - Farcaster
+- Engagement analytics
+- Sentiment feedback loops
+- Community growth tracking
+
+---
+
+## 🖥 Admin Dashboard (React)
+
+- Real-time agent lifecycle controls (Start / Pause / Resume)
+- Portfolio performance tracking
+- Treasury analytics
+- Social performance metrics
+- Deployment history
+- Log viewer
+- Configuration management
+
+---
+
+## 🏗 Architecture
+
+
 ┌─────────────────────────────────────────────────────────────┐
-│                    OpenClaw Agent Engine                     │
+│ OpenClaw Agent Engine │
 ├─────────────────────────────────────────────────────────────┤
-│  ┌──────────────┐  ┌──────────────┐  ┌──────────────┐      │
-│  │   Trend      │  │   Creative   │  │   Onchain    │      │
-│  │  Detection   │──│   Assets     │──│  Deployment  │      │
-│  └──────────────┘  └──────────────┘  └──────────────┘      │
-│         │                   │                   │           │
-│         └───────────────────┼───────────────────┘           │
-│                             ▼                               │
-│  ┌─────────────────────────────────────────────────────┐   │
-│  │           Financial Intelligence Layer               │   │
-│  │  (ROI Tracking, Treasury, Risk Management)          │   │
-│  └─────────────────────────────────────────────────────┘   │
-│                             │                               │
-│                             ▼                               │
-│  ┌─────────────────────────────────────────────────────┐   │
-│  │           Social Integration & Feedback              │   │
-│  └─────────────────────────────────────────────────────┘   │
+│ Trend Detection → Creative Engine → Onchain Deployment │
+│ ↓ │
+│ Financial Intelligence Layer │
+│ ↓ │
+│ Social Integration & Feedback │
 └─────────────────────────────────────────────────────────────┘
-                              │
-                              ▼
-┌─────────────────────────────────────────────────────────────┐
-│                    Admin Dashboard (React)                   │
-│  - Real-time Monitoring  - Financial Analytics              │
-│  - Asset Management      - Configuration                    │
-└─────────────────────────────────────────────────────────────┘
-```
+↓
+React Admin Dashboard
 
-## Quick Start
+React Admin Dashboard
+
+
+---
+
+## ⚡ Quick Start
 
 ### Prerequisites
 
 - Node.js 18+
 - npm or yarn
-- API keys for:
-  - OpenAI (creative generation)
-  - X/Twitter (social integration)
-  - Neynar (Farcaster integration)
-  - Base network wallet with ETH
+- Base wallet funded with ETH
+- API keys:
+  - OpenAI
+  - X (Twitter)
+  - Neynar (Farcaster)
+
+---
 
 ### Installation
 
-1. Clone the repository:
 ```bash
 git clone https://github.com/yourusername/openclaw.git
 cd openclaw
-```
-
-2. Install dependencies:
-```bash
 npm install
-```
 
-3. Configure environment variables:
-```bash
+
+Create environment file:
+
 cp .env.example .env
-# Edit .env with your API keys
-```
 
-4. Start the development servers:
-```bash
-# Start both frontend and backend
-npm run full:dev
 
-# Or start separately
-npm run dev        # Frontend only
-npm run server:dev # Backend only
-```
+Add required keys:
 
-5. Open http://localhost:5173 for the dashboard
+OPENAI_API_KEY=
+X_API_KEY=
+X_API_SECRET=
+NEYNAR_API_KEY=
+AGENT_WALLET_PRIVATE_KEY=
+BASE_RPC_URL=
 
-## Configuration
 
-### Environment Variables
+Run development:
 
-| Variable | Description | Required |
-|----------|-------------|----------|
-| `OPENAI_API_KEY` | OpenAI API for image/text generation | Yes |
-| `X_API_KEY` | X/Twitter API key | Yes |
-| `X_API_SECRET` | X/Twitter API secret | Yes |
-| `NEYNAR_API_KEY` | Neynar API for Farcaster | Yes |
-| `BASE_RPC_URL` | Base network RPC endpoint | No |
-| `AGENT_WALLET_PRIVATE_KEY` | Agent's wallet private key | Yes |
+npm run full:dev      # Frontend + Backend
+npm run dev           # Frontend only
+npm run server:dev    # Backend only
 
-### Agent Parameters
 
-Edit `server/agent.ts` to customize:
+Dashboard runs at:
 
-- `SENTIMENT_THRESHOLD_NEGATIVE`: Minimum sentiment for deployment (-0.5)
-- `MAX_DAILY_SPEND`: Maximum daily spend in USD (1000)
-- `MAX_SINGLE_ASSET_ALLOCATION`: Max % of treasury per asset (20%)
-- `STOP_LOSS_THRESHOLD`: Auto-sell at loss threshold (-30%)
-- `TREND_CHECK_INTERVAL`: How often to check trends (5 minutes)
+http://localhost:5173
 
-## API Endpoints
+⚙ Agent Configuration
 
-### Agent Control
-- `GET /api/agent/status` - Get agent status
-- `POST /api/agent/start` - Start the agent
-- `POST /api/agent/pause` - Pause the agent
-- `POST /api/agent/resume` - Resume the agent
+Edit:
 
-### Data
-- `GET /api/trends` - Detected trends
-- `GET /api/assets` - Deployed assets
-- `GET /api/portfolio` - Portfolio status
-- `GET /api/financial/treasury` - Treasury status
-- `GET /api/social/posts` - Social media posts
-- `GET /api/logs` - System logs
+server/agent.ts
 
-## Operational Principles
 
-1. **Absolute Autonomy**: Operates without human intervention in core decision-making
-2. **Profitability & Sustainability**: Prioritizes long-term financial health
-3. **Transparency**: All significant decisions logged publicly
-4. **Strategic Adaptability**: Learns from market feedback
-5. **Base Network Native**: All transactions on Base
+Key parameters:
 
-## Safety & Risk Management
+Parameter	Purpose	Default
+SENTIMENT_THRESHOLD_NEGATIVE	Minimum acceptable sentiment	-0.5
+MAX_DAILY_SPEND	Daily treasury cap (USD)	1000
+MAX_SINGLE_ASSET_ALLOCATION	Max treasury % per asset	20%
+STOP_LOSS_THRESHOLD	Auto-sell threshold	-30%
+TREND_CHECK_INTERVAL	Trend scan frequency	5 minutes
+📡 API Endpoints
+Agent Control
+GET  /api/agent/status
+POST /api/agent/start
+POST /api/agent/pause
+POST /api/agent/resume
 
-- Daily spend limits prevent runaway spending
-- Stop-loss mechanisms protect against major losses
-- Portfolio diversification rules prevent over-concentration
-- Sentiment thresholds prevent deployment during negative sentiment
-- Ethical guidelines avoid harmful content
+Data & Analytics
+GET /api/trends
+GET /api/assets
+GET /api/portfolio
+GET /api/financial/treasury
+GET /api/social/posts
+GET /api/logs
 
-## Project Structure
+🛡 Risk Management
 
-```
+Daily spending caps
+
+Allocation ceilings
+
+Stop-loss automation
+
+Sentiment gating
+
+Portfolio diversification rules
+
+Ethical content filtering
+
+Autonomy does not mean recklessness.
+
+📁 Project Structure
 openclaw/
-├── src/                    # React frontend
-│   ├── App.tsx            # Main dashboard
-│   ├── App.css            # Styles
+├── src/                     # React frontend
+│   ├── App.tsx
 │   └── ...
-├── server/                 # Backend API & Agent
-│   ├── agent.ts           # Main agent orchestrator
-│   ├── index.ts           # Express API server
-│   ├── modules/           # Agent modules
+├── server/                  # Backend & Agent
+│   ├── agent.ts
+│   ├── index.ts
+│   ├── modules/
 │   │   ├── trend-detection.ts
 │   │   ├── creative-assets.ts
 │   │   ├── onchain-deployment.ts
 │   │   ├── financial-intelligence.ts
 │   │   └── social-integration.ts
-│   └── utils/             # Utilities
-│       ├── memory.ts      # Persistent storage
-│       ├── scheduler.ts   # Cron-like scheduling
-│       └── logger.ts      # Logging system
-├── server/data/           # Markdown memory files
+│   └── utils/
+│       ├── memory.ts
+│       ├── scheduler.ts
+│       └── logger.ts
+├── server/data/
 └── package.json
-```
 
-## Development Roadmap
+🗺 Roadmap
 
-- [x] Core agent infrastructure
-- [x] Trend detection & sentiment analysis
-- [x] Creative asset generation
-- [x] Onchain deployment (Base)
-- [x] Financial intelligence layer
-- [x] Social integration
-- [x] Admin dashboard
-- [x] Persistent memory system
-- [ ] x402 micropayment integration
-- [ ] Advanced portfolio rebalancing
-- [ ] Multi-agent coordination
-- [ ] Governance token integration
+✅ Core autonomous engine
 
-## Contributing
+✅ Trend detection
 
-Contributions are welcome! Please read our [Contributing Guide](CONTRIBUTING.md) for details.
+✅ Onchain deployment (Base)
 
-## License
+✅ Financial intelligence layer
 
-MIT License - see [LICENSE](LICENSE) file for details.
+✅ Social integration
 
-## Disclaimer
+✅ Dashboard UI
 
-This is experimental software. Use at your own risk. The autonomous nature of this agent means it will make independent financial decisions. Always monitor its activity and set appropriate limits.
+⏳ x402 micropayment integration
 
-## Support
+⏳ Advanced portfolio rebalancing
 
-- Twitter: [@OpenClawAI](https://twitter.com/OpenClawAI)
-- Farcaster: [@openclaw](https://warpcast.com/openclaw)
-- Discord: [Join our community](https://discord.gg/openclaw)
+⏳ Multi-agent coordination
 
----
+⏳ Governance token integration
 
-Built with on [Base](https://base.org) | Powered by [OpenClaw](https://openclaw.io)
-#   d e p l o y - a g e n t  
- 
+⚠ Disclaimer
+
+This is experimental software.
+
+OpenClaw makes independent financial decisions. Always:
+
+Monitor treasury exposure
+
+Set appropriate limits
+
+Understand market risks
+
+You are responsible for deployed capital.
+
+🤝 Contributing
+
+Contributions are welcome.
+
+Please review CONTRIBUTING.md before submitting pull requests.
+
+📜 License
+
+MIT License — see LICENSE file.
+
+🌍 Community
+
+Twitter: https://twitter.com/OpenClawAI
+
+Farcaster: https://warpcast.com/openclaw
+
+Discord: https://discord.gg/openclaw
+
+Built on Base. Powered by Autonomous Intelligence.
